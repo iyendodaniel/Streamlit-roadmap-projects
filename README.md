@@ -52,7 +52,7 @@ I'll be extending some of these apps with:
 
 ## 📬 Connect With Me
 
-- [LinkedIn](https://linkedin.com/in/daniel-iyendo-5972)
+- [LinkedIn](https://linkedin.com/in/danieliyendo)
 - GitHub: [@Daniel](https://github.com/yourusername)
 - Email: `iyendodaniel4@gmail.com`
 
